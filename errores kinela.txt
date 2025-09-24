@@ -1,0 +1,425 @@
+PS C:\Users\JOHN\K-nela Re> flutter clean
+Deleting build...                                                  142ms
+Deleting .dart_tool...                                             284ms
+Deleting ephemeral...                                               94ms
+Deleting Generated.xcconfig...                                      14ms
+Deleting flutter_export_environment.sh...                            9ms
+Deleting ephemeral...                                               46ms
+Deleting ephemeral...                                              110ms
+Deleting ephemeral...                                              122ms
+Deleting .flutter-plugins-dependencies...                          135ms
+PS C:\Users\JOHN\K-nela Re> flutter pub get
+Resolving dependencies... (2.7s)
+Downloading packages...
+  characters 1.4.0 (1.4.1 available)
+  image_picker_android 0.8.13+1 (0.8.13+3 available)
+  leak_tracker 11.0.1 (11.0.2 available)
+  lints 4.0.0 (6.0.0 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.16.0 (1.17.0 available)
+  shared_preferences_android 2.4.12 (2.4.13 available)
+  test_api 0.7.6 (0.7.7 available)
+Got dependencies!
+9 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+PS C:\Users\JOHN\K-nela Re> flutter analyze
+Resolving dependencies... (2.7s)
+Downloading packages...
+  characters 1.4.0 (1.4.1 available)
+  flutter_lints 4.0.0 (6.0.0 available)
+  image_picker_android 0.8.13+1 (0.8.13+3 available)
+  leak_tracker 11.0.1 (11.0.2 available)
+  lints 4.0.0 (6.0.0 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.16.0 (1.17.0 available)
+  shared_preferences_android 2.4.12 (2.4.13 available)
+  test_api 0.7.6 (0.7.7 available)
+Got dependencies!
+9 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing K-nela Re...                                                  
+
+   info - The import of 'package:flutter/widgets.dart' is unnecessary because all of the used elements are also provided by          the import of 'package:flutter/material.dart' - lib\screens\picks_screen.dart:4:8 - unnecessary_import
+warning - The value of the field '_buttonStage' isn't used - lib\screens\picks_screen.dart:15:7 - unused_field
+   info - An uninitialized field should have an explicit type annotation - lib\screens\picks_screen.dart:20:7 -
+          prefer_typing_uninitialized_variables
+  error - The name 'AppState' isn't a type, so it can't be used as a type argument - lib\screens\picks_screen.dart:25:35 -
+         non_type_as_type_argument
+warning - The declaration '_weekdayLabel' isn't referenced - lib\screens\picks_screen.dart:33:10 - unused_element
+warning - The declaration '_multiLogo' isn't referenced - lib\screens\picks_screen.dart:45:10 - unused_element
+   info - Use 'const' with the constructor to improve performance - lib\screens\picks_screen.dart:56:12 -
+          prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\picks_screen.dart:72:24 -
+          prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\picks_screen.dart:72:38 -
+          prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\picks_screen.dart:74:15 -
+   info - Use 'const' with the constructor to improve performance - lib\screens\picks_screen.dart:79:24 -
+          prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\picks_screen.dart:79:38 -
+          prefer_const_constructors
+   info - Use 'const' for final variables initialized to a constant value - lib\services\weekly_award.dart:12:5 -
+          prefer_const_declarations
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after
+          v3.18.0-0.1.pre - lib\theme.dart:23:37 - deprecated_member_use
+
+14 issues found. (ran in 19.7s)
+PS C:\Users\JOHN\K-nela Re> flutter run
+Connected devices:
+Windows (desktop) • windows • windows-x64    • Microsoft Windows [Versi¢n 10.0.19045.6216]
+Chrome (web)      • chrome  • web-javascript • Google Chrome 140.0.7339.128
+Edge (web)        • edge    • web-javascript • Microsoft Edge 139.0.3405.102
+[1]: Windows (windows)
+[2]: Chrome (chrome)
+[3]: Edge (edge)
+Please choose one (or "q" to quit): 2
+Resolving dependencies... (1.8s)
+Downloading packages...
+  characters 1.4.0 (1.4.1 available)
+  flutter_lints 4.0.0 (6.0.0 available)
+  image_picker_android 0.8.13+1 (0.8.13+3 available)
+  leak_tracker 11.0.1 (11.0.2 available)
+  lints 4.0.0 (6.0.0 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.16.0 (1.17.0 available)
+  shared_preferences_android 2.4.12 (2.4.13 available)
+  test_api 0.7.6 (0.7.7 available)
+Got dependencies!
+9 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Launching lib\main.dart on Chrome in debug mode...
+lib/screens/picks_screen.dart:25:35: Error: 'AppState' isn't a type.
+    final appState = context.read<AppState>();
+                                  ^^^^^^^^
+Unhandled exception:
+Unsupported operation: Unsupported invalid type InvalidType(<invalid>) (InvalidType). Encountered while compiling
+file:///C:/Users/JOHN/K-nela%20Re/lib/screens/picks_screen.dart, which contains the type: InvalidType(<invalid>).
+#0      LibraryCompiler._typeCompilationError (package:dev_compiler/src/kernel/compiler_new.dart:4451)
+#1      LibraryCompiler._emitType (package:dev_compiler/src/kernel/compiler_new.dart:4416)
+#2      LibraryCompiler._emitArgumentGroups (package:dev_compiler/src/kernel/compiler_new.dart:7931)
+#3      LibraryCompiler._emitArgumentList (package:dev_compiler/src/kernel/compiler_new.dart:7906)
+#4      LibraryCompiler.visitStaticInvocation (package:dev_compiler/src/kernel/compiler_new.dart:7637)
+#5      StaticInvocation.accept (package:kernel/src/ast/expressions.dart:2602)
+#6      LibraryCompiler._visitExpression (package:dev_compiler/src/kernel/compiler_new.dart:5112)
+#7      LibraryCompiler._visitInitializer (package:dev_compiler/src/kernel/compiler_new.dart:2702)
+#8      LibraryCompiler.visitVariableDeclaration (package:dev_compiler/src/kernel/compiler_new.dart:6001)
+#9      VariableDeclaration.accept (package:kernel/src/ast/statements.dart:1704)
+#10     LibraryCompiler._visitStatement (package:dev_compiler/src/kernel/compiler_new.dart:5015)
+#11     MappedIterable.elementAt (dart:_internal/iterable.dart:402)
+#12     ListIterator.moveNext (dart:_internal/iterable.dart:371)
+#13     new _GrowableList._ofEfficientLengthIterable (dart:core-patch/growable_array.dart:194)
+#14     new _GrowableList.of (dart:core-patch/growable_array.dart:154)
+#15     new List.of (dart:core-patch/array_patch.dart:39)
+#16     SetBase.toList (dart:collection/set.dart:119)
+#17     LibraryCompiler.visitBlock (package:dev_compiler/src/kernel/compiler_new.dart:5222)
+#18     Block.accept (package:kernel/src/ast/statements.dart:103)
+#19     LibraryCompiler._visitStatement (package:dev_compiler/src/kernel/compiler_new.dart:5015)
+#20     LibraryCompiler._emitFunctionScopedBody (package:dev_compiler/src/kernel/compiler_new.dart:5048)
+#21     LibraryCompiler._emitFunction.<anonymous closure> (package:dev_compiler/src/kernel/compiler_new.dart:4638)
+#22     LibraryCompiler._withLetScope (package:dev_compiler/src/kernel/compiler_new.dart:3632)
+#23     LibraryCompiler._withCurrentFunction (package:dev_compiler/src/kernel/compiler_new.dart:4812)
+#24     LibraryCompiler._emitFunction (package:dev_compiler/src/kernel/compiler_new.dart:4630)
+#25     LibraryCompiler._emitMethodDeclaration.<anonymous closure> (package:dev_compiler/src/kernel/compiler_new.dart:2912)#26     LibraryCompiler._withMethodDeclarationContext (package:dev_compiler/src/kernel/compiler_new.dart:4837)
+#27     LibraryCompiler._emitMethodDeclaration (package:dev_compiler/src/kernel/compiler_new.dart:2910)
+#28     LibraryCompiler._emitClassProperties (package:dev_compiler/src/kernel/compiler_new.dart:2851)
+#29     LibraryCompiler._emitClassDeclaration (package:dev_compiler/src/kernel/compiler_new.dart:1452)
+#30     LibraryCompiler._emitClass (package:dev_compiler/src/kernel/compiler_new.dart:1390)
+#31     List.forEach (dart:core-patch/growable_array.dart:425)
+#32     LibraryCompiler._emitLibrary (package:dev_compiler/src/kernel/compiler_new.dart:1312)
+#33     LibraryCompiler.emitLibrary (package:dev_compiler/src/kernel/compiler_new.dart:926)
+#34     LibraryBundleCompiler.emitModule (package:dev_compiler/src/kernel/compiler_new.dart:163)
+#35     IncrementalJavaScriptBundler.compile (package:frontend_server/src/javascript_bundle.dart:300)
+#36     FrontendCompiler.writeJavaScriptBundle (package:frontend_server/frontend_server.dart:898)
+<asynchronous suspension>
+#37     FrontendCompiler.compile (package:frontend_server/frontend_server.dart:708)
+<asynchronous suspension>
+#38     listenAndCompile.<anonymous closure> (package:frontend_server/frontend_server.dart:1423)
+<asynchronous suspension>
+The Dart compiler exited unexpectedly.
+Waiting for connection from debug service on Chrome...            292.8s
+Failed to compile application.
+PS C:\Users\JOHN\K-nela Re> 
+[{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "non_type_as_type_argument",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/non_type_as_type_argument",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 8,
+	"message": "The name 'AppState' isn't a type, so it can't be used as a type argument.\nTry correcting the name to an existing type, or defining a type named 'AppState'.",
+	"source": "dart",
+	"startLineNumber": 25,
+	"startColumn": 35,
+	"endLineNumber": 25,
+	"endColumn": 43,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "unused_field",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/unused_field",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 4,
+	"message": "The value of the field '_buttonStage' isn't used.\nTry removing the field, or using it.",
+	"source": "dart",
+	"startLineNumber": 15,
+	"startColumn": 7,
+	"endLineNumber": 15,
+	"endColumn": 19,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "unused_element",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/unused_element",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 4,
+	"message": "The declaration '_weekdayLabel' isn't referenced.\nTry removing the declaration of '_weekdayLabel'.",
+	"source": "dart",
+	"startLineNumber": 33,
+	"startColumn": 10,
+	"endLineNumber": 33,
+	"endColumn": 23,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "unused_element",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/unused_element",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 4,
+	"message": "The declaration '_multiLogo' isn't referenced.\nTry removing the declaration of '_multiLogo'.",
+	"source": "dart",
+	"startLineNumber": 45,
+	"startColumn": 10,
+	"endLineNumber": 45,
+	"endColumn": 20,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "unnecessary_import",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/unnecessary_import",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 2,
+	"message": "The import of 'package:flutter/widgets.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart'.\nTry removing the import directive.",
+	"source": "dart",
+	"startLineNumber": 4,
+	"startColumn": 8,
+	"endLineNumber": 4,
+	"endColumn": 38,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "prefer_typing_uninitialized_variables",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/prefer_typing_uninitialized_variables",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 2,
+	"message": "An uninitialized field should have an explicit type annotation.\nTry adding a type annotation.",
+	"source": "dart",
+	"startLineNumber": 20,
+	"startColumn": 7,
+	"endLineNumber": 20,
+	"endColumn": 8,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "prefer_const_constructors",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/prefer_const_constructors",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 2,
+	"message": "Use 'const' with the constructor to improve performance.\nTry adding the 'const' keyword to the constructor invocation.",
+	"source": "dart",
+	"startLineNumber": 56,
+	"startColumn": 12,
+	"endLineNumber": 56,
+	"endColumn": 50,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "prefer_const_constructors",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/prefer_const_constructors",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 2,
+	"message": "Use 'const' with the constructor to improve performance.\nTry adding the 'const' keyword to the constructor invocation.",
+	"source": "dart",
+	"startLineNumber": 72,
+	"startColumn": 24,
+	"endLineNumber": 72,
+	"endColumn": 53,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "prefer_const_constructors",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/prefer_const_constructors",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 2,
+	"message": "Use 'const' with the constructor to improve performance.\nTry adding the 'const' keyword to the constructor invocation.",
+	"source": "dart",
+	"startLineNumber": 72,
+	"startColumn": 38,
+	"endLineNumber": 72,
+	"endColumn": 52,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "prefer_const_constructors",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/prefer_const_constructors",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 2,
+	"message": "Use 'const' with the constructor to improve performance.\nTry adding the 'const' keyword to the constructor invocation.",
+	"source": "dart",
+	"startLineNumber": 74,
+	"startColumn": 15,
+	"endLineNumber": 74,
+	"endColumn": 34,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "prefer_const_constructors",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/prefer_const_constructors",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 2,
+	"message": "Use 'const' with the constructor to improve performance.\nTry adding the 'const' keyword to the constructor invocation.",
+	"source": "dart",
+	"startLineNumber": 79,
+	"startColumn": 24,
+	"endLineNumber": 79,
+	"endColumn": 53,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/screens/picks_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "prefer_const_constructors",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/prefer_const_constructors",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 2,
+	"message": "Use 'const' with the constructor to improve performance.\nTry adding the 'const' keyword to the constructor invocation.",
+	"source": "dart",
+	"startLineNumber": 79,
+	"startColumn": 38,
+	"endLineNumber": 79,
+	"endColumn": 52,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/services/weekly_award.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "prefer_const_declarations",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/prefer_const_declarations",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 2,
+	"message": "Use 'const' for final variables initialized to a constant value.\nTry replacing 'final' with 'const'.",
+	"source": "dart",
+	"startLineNumber": 12,
+	"startColumn": 5,
+	"endLineNumber": 12,
+	"endColumn": 34,
+	"origin": "extHost1"
+},{
+	"resource": "/C:/Users/JOHN/K-nela Re/lib/theme.dart",
+	"owner": "_generated_diagnostic_collection_name_#0",
+	"code": {
+		"value": "deprecated_member_use",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/deprecated_member_use",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 2,
+	"message": "'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre.\nTry replacing the use of the deprecated member with the replacement.",
+	"source": "dart",
+	"startLineNumber": 23,
+	"startColumn": 37,
+	"endLineNumber": 23,
+	"endColumn": 47,
+	"tags": [
+		2
+	],
+	"origin": "extHost1"
+}]
